@@ -1,0 +1,1074 @@
+{
+  "version": 9,
+  "structuredDefaults": "inherited",
+  "anchors": {
+    "sosyValetExigences::architectureLogique": {
+      "gv": {
+        "gvViews": {
+          "group": {
+            "layout": {
+              "sosyValetExigences::architectureLogique::logicielSupervision": {
+                "x": -124,
+                "y": -35,
+                "parentKey": null,
+                "collapsedW": 160,
+                "collapsedH": 114,
+                "placedByHand": true
+              },
+              "sosyValetExigences::architectureLogique::applicationConducteur": {
+                "x": 192,
+                "y": 8,
+                "parentKey": null,
+                "collapsedW": 164,
+                "collapsedH": 128
+              },
+              "sosyValetExigences::architectureLogique::tableauBordExploitant": {
+                "x": 8,
+                "y": 168,
+                "parentKey": null,
+                "collapsedW": 164,
+                "collapsedH": 100
+              }
+            },
+            "ports": {},
+            "edgeRoutes": {},
+            "edgeAnchors": {},
+            "edgeGeometry": {},
+            "gvRelations": "structural",
+            "lineStyle": "straight"
+          },
+          "tree": {
+            "layout": {
+              "sosyValetExigences::architectureLogique::logicielSupervision": {
+                "x": 0,
+                "y": 0,
+                "parentKey": null,
+                "w": 150,
+                "h": 114
+              },
+              "sosyValetExigences::architectureLogique::applicationConducteur": {
+                "x": 182,
+                "y": 0,
+                "parentKey": null,
+                "w": 164,
+                "h": 128
+              },
+              "sosyValetExigences::architectureLogique::tableauBordExploitant": {
+                "x": 0,
+                "y": 160,
+                "parentKey": null,
+                "w": 164,
+                "h": 100
+              }
+            },
+            "ports": {},
+            "edgeRoutes": {},
+            "edgeAnchors": {},
+            "edgeGeometry": {},
+            "expandedElements": [],
+            "gvRelations": "parts",
+            "gvFilters": [],
+            "lineStyle": "orthogonal"
+          }
+        },
+        "gvMode": "tree"
+      },
+      "sv": {
+        "layout": {
+          "sosyValetExigences::architectureLogique": {
+            "x": 22,
+            "y": 22,
+            "parentKey": null,
+            "w": 1131,
+            "h": 260
+          },
+          "sosyValetExigences::architectureLogique/sosyValetExigences::architectureLogique::logicielSupervision": {
+            "x": 22,
+            "y": 38,
+            "parentKey": "sosyValetExigences::architectureLogique",
+            "w": 293,
+            "h": 200
+          },
+          "sosyValetExigences::architectureLogique/sosyValetExigences::architectureLogique::applicationConducteur": {
+            "x": 360,
+            "y": 38,
+            "parentKey": "sosyValetExigences::architectureLogique",
+            "w": 327,
+            "h": 200
+          },
+          "sosyValetExigences::architectureLogique/sosyValetExigences::architectureLogique::tableauBordExploitant": {
+            "x": 782,
+            "y": 38,
+            "parentKey": "sosyValetExigences::architectureLogique",
+            "w": 327,
+            "h": 200
+          }
+        },
+        "ports": {},
+        "edgeRoutes": {},
+        "edgeAnchors": {},
+        "edgeGeometry": {}
+      },
+      "iv": {
+        "layout": {
+          "sosyValetExigences::architectureLogique::applicationConducteur": {
+            "x": 426,
+            "y": 16,
+            "parentKey": null,
+            "w": 486,
+            "h": 308
+          },
+          "sosyValetExigences::architectureLogique::logicielSupervision": {
+            "x": 16,
+            "y": 16,
+            "parentKey": null,
+            "w": 358,
+            "h": 398
+          },
+          "sosyValetExigences::architectureLogique::tableauBordExploitant": {
+            "x": 426,
+            "y": 372,
+            "parentKey": null,
+            "w": 364,
+            "h": 308
+          },
+          "sosyValetExigences::architectureLogique::applicationConducteur::dialogueMode": {
+            "x": 22,
+            "y": 228,
+            "parentKey": "sosyValetExigences::architectureLogique::applicationConducteur",
+            "collapsedW": 205,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::applicationConducteur::carteGuidage": {
+            "x": 259,
+            "y": 228,
+            "parentKey": "sosyValetExigences::architectureLogique::applicationConducteur",
+            "collapsedW": 205,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::applicationConducteur::suiviVehicule": {
+            "x": 22,
+            "y": 138,
+            "parentKey": "sosyValetExigences::architectureLogique::applicationConducteur",
+            "collapsedW": 218,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::applicationConducteur::chatbot": {
+            "x": 272,
+            "y": 138,
+            "parentKey": "sosyValetExigences::architectureLogique::applicationConducteur",
+            "collapsedW": 168,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::applicationConducteur::notifications": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architectureLogique::applicationConducteur",
+            "collapsedW": 259,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::logicielSupervision::baseDonnees": {
+            "x": 22,
+            "y": 318,
+            "parentKey": "sosyValetExigences::architectureLogique::logicielSupervision",
+            "collapsedW": 191,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::logicielSupervision::gestionnaireRecharge": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architectureLogique::logicielSupervision",
+            "collapsedW": 314,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::logicielSupervision::planificateurTrajets": {
+            "x": 22,
+            "y": 138,
+            "parentKey": "sosyValetExigences::architectureLogique::logicielSupervision",
+            "collapsedW": 314,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::logicielSupervision::moduleLocalisation": {
+            "x": 22,
+            "y": 228,
+            "parentKey": "sosyValetExigences::architectureLogique::logicielSupervision",
+            "collapsedW": 286,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::tableauBordExploitant::vueOccupation": {
+            "x": 22,
+            "y": 228,
+            "parentKey": "sosyValetExigences::architectureLogique::tableauBordExploitant",
+            "collapsedW": 218,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::tableauBordExploitant::suiviRecharges": {
+            "x": 22,
+            "y": 138,
+            "parentKey": "sosyValetExigences::architectureLogique::tableauBordExploitant",
+            "collapsedW": 232,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architectureLogique::tableauBordExploitant::journalEvenements": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architectureLogique::tableauBordExploitant",
+            "collapsedW": 320,
+            "collapsedH": 58
+          }
+        },
+        "ports": {},
+        "edgeRoutes": {},
+        "edgeAnchors": {},
+        "edgeGeometry": {},
+        "lineStyle": "orthogonal",
+        "hiddenInternals": {}
+      },
+      "grv": {
+        "gridPreset": "matrix",
+        "matrixRelationship": "allocation"
+      }
+    },
+    "sosyValetExigences::architecturePhysique": {
+      "gv": {
+        "gvMode": "tree",
+        "gvViews": {
+          "tree": {
+            "gvRelations": "all",
+            "layout": {
+              "sosyValetExigences::architecturePhysique::sosyValet": {
+                "x": 729,
+                "y": 0,
+                "parentKey": null,
+                "w": 104,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::panneauEntree": {
+                "x": 0,
+                "y": 160,
+                "parentKey": null,
+                "w": 110,
+                "h": 56,
+                "placedByHand": true
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::boxDepose": {
+                "x": 125,
+                "y": 160,
+                "parentKey": null,
+                "w": 104,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::boxSortie": {
+                "x": 245,
+                "y": 160,
+                "parentKey": null,
+                "w": 104,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::capteurPlace": {
+                "x": 365,
+                "y": 160,
+                "parentKey": null,
+                "w": 104,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::enginTransport": {
+                "x": 566.25,
+                "y": 160,
+                "parentKey": null,
+                "w": 116,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::borneRecharge": {
+                "x": 1080,
+                "y": 160,
+                "parentKey": null,
+                "w": 109,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision": {
+                "x": 1246,
+                "y": 160,
+                "parentKey": null,
+                "w": 143,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::uniteAlimentationElectrique": {
+                "x": 1405,
+                "y": 160,
+                "parentKey": null,
+                "w": 205,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::boxDepose::capteurBox": {
+                "x": 125,
+                "y": 314,
+                "parentKey": null,
+                "w": 104,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::capteurMasse": {
+                "x": 245,
+                "y": 314,
+                "parentKey": null,
+                "w": 104,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::detecteurPersonnes": {
+                "x": 365,
+                "y": 314,
+                "parentKey": null,
+                "w": 143,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::capteurOrientation": {
+                "x": 524,
+                "y": 314,
+                "parentKey": null,
+                "w": 143,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::moduleAutodiagnostic": {
+                "x": 683,
+                "y": 314,
+                "parentKey": null,
+                "w": 157,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::uniteCommunicationSansFil": {
+                "x": 856,
+                "y": 314,
+                "parentKey": null,
+                "w": 191,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::borneRecharge::connecteurRecharge": {
+                "x": 1063,
+                "y": 314,
+                "parentKey": null,
+                "w": 143,
+                "h": 58
+              },
+              "sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision::uniteCommunicationSansFil": {
+                "x": 1222,
+                "y": 314,
+                "parentKey": null,
+                "w": 191,
+                "h": 58
+              }
+            },
+            "ports": {},
+            "edgeRoutes": {},
+            "edgeAnchors": {},
+            "edgeGeometry": {
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::panneauEntree:panneauEntree": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 773,136 L 63,136 Q 55,136 55,144 L 55,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 55,
+                  "y": 160
+                },
+                "label": {
+                  "x": 55,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 55,
+                    "y": 136
+                  },
+                  {
+                    "x": 55,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::boxDepose:boxDepose": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 773,136 L 185,136 Q 177,136 177,144 L 177,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 177,
+                  "y": 160
+                },
+                "label": {
+                  "x": 177,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 177,
+                    "y": 136
+                  },
+                  {
+                    "x": 177,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::boxDepose->sosyValetExigences::architecturePhysique::sosyValet::boxDepose::capteurBox:capteurBox": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 177,218 L 177,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 177,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 177,
+                  "y": 314
+                },
+                "label": {
+                  "x": 177,
+                  "y": 266
+                },
+                "points": [
+                  {
+                    "x": 177,
+                    "y": 218
+                  },
+                  {
+                    "x": 177,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::boxSortie:boxSortie": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 773,136 L 305,136 Q 297,136 297,144 L 297,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 297,
+                  "y": 160
+                },
+                "label": {
+                  "x": 297,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 297,
+                    "y": 136
+                  },
+                  {
+                    "x": 297,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::capteurPlace:capteurPlace": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 773,136 L 425,136 Q 417,136 417,144 L 417,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 417,
+                  "y": 160
+                },
+                "label": {
+                  "x": 417,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 417,
+                    "y": 136
+                  },
+                  {
+                    "x": 417,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::enginTransport:enginTransport": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 773,136 L 632.25,136 Q 624.25,136 624.25,144 L 624.25,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 624.25,
+                  "y": 160
+                },
+                "label": {
+                  "x": 624.25,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 624.25,
+                    "y": 136
+                  },
+                  {
+                    "x": 624.25,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::enginTransport->sosyValetExigences::architecturePhysique::sosyValet::enginTransport::capteurMasse:capteurMasse": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 624.25,218 L 624.25,282 Q 624.25,290 616.25,290 L 305,290 Q 297,290 297,298 L 297,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 624.25,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 297,
+                  "y": 314
+                },
+                "label": {
+                  "x": 297,
+                  "y": 290
+                },
+                "points": [
+                  {
+                    "x": 624.25,
+                    "y": 218
+                  },
+                  {
+                    "x": 624.25,
+                    "y": 290
+                  },
+                  {
+                    "x": 297,
+                    "y": 290
+                  },
+                  {
+                    "x": 297,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::enginTransport->sosyValetExigences::architecturePhysique::sosyValet::enginTransport::detecteurPersonnes:detecteurPersonnes": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 624.25,218 L 624.25,282 Q 624.25,290 616.25,290 L 444.5,290 Q 436.5,290 436.5,298 L 436.5,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 624.25,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 436.5,
+                  "y": 314
+                },
+                "label": {
+                  "x": 436.5,
+                  "y": 290
+                },
+                "points": [
+                  {
+                    "x": 624.25,
+                    "y": 218
+                  },
+                  {
+                    "x": 624.25,
+                    "y": 290
+                  },
+                  {
+                    "x": 436.5,
+                    "y": 290
+                  },
+                  {
+                    "x": 436.5,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::enginTransport->sosyValetExigences::architecturePhysique::sosyValet::enginTransport::capteurOrientation:capteurOrientation": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 624.25,218 L 624.25,282 Q 624.25,290 616.25,290 L 603.5,290 Q 595.5,290 595.5,298 L 595.5,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 624.25,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 595.5,
+                  "y": 314
+                },
+                "label": {
+                  "x": 595.5,
+                  "y": 290
+                },
+                "points": [
+                  {
+                    "x": 624.25,
+                    "y": 218
+                  },
+                  {
+                    "x": 624.25,
+                    "y": 290
+                  },
+                  {
+                    "x": 595.5,
+                    "y": 290
+                  },
+                  {
+                    "x": 595.5,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::enginTransport->sosyValetExigences::architecturePhysique::sosyValet::enginTransport::moduleAutodiagnostic:moduleAutodiagnostic": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 624.25,218 L 624.25,282 Q 624.25,290 632.25,290 L 753.5,290 Q 761.5,290 761.5,298 L 761.5,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 624.25,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 761.5,
+                  "y": 314
+                },
+                "label": {
+                  "x": 761.5,
+                  "y": 290
+                },
+                "points": [
+                  {
+                    "x": 624.25,
+                    "y": 218
+                  },
+                  {
+                    "x": 624.25,
+                    "y": 290
+                  },
+                  {
+                    "x": 761.5,
+                    "y": 290
+                  },
+                  {
+                    "x": 761.5,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::enginTransport->sosyValetExigences::architecturePhysique::sosyValet::enginTransport::uniteCommunicationSansFil:uniteCommunicationSansFil": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 624.25,218 L 624.25,282 Q 624.25,290 632.25,290 L 943.5,290 Q 951.5,290 951.5,298 L 951.5,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 624.25,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 951.5,
+                  "y": 314
+                },
+                "label": {
+                  "x": 951.5,
+                  "y": 290
+                },
+                "points": [
+                  {
+                    "x": 624.25,
+                    "y": 218
+                  },
+                  {
+                    "x": 624.25,
+                    "y": 290
+                  },
+                  {
+                    "x": 951.5,
+                    "y": 290
+                  },
+                  {
+                    "x": 951.5,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::borneRecharge:borneRecharge": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 789,136 L 1126.5,136 Q 1134.5,136 1134.5,144 L 1134.5,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 1134.5,
+                  "y": 160
+                },
+                "label": {
+                  "x": 1134.5,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 1134.5,
+                    "y": 136
+                  },
+                  {
+                    "x": 1134.5,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::borneRecharge->sosyValetExigences::architecturePhysique::sosyValet::borneRecharge::connecteurRecharge:connecteurRecharge": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 1134.5,218 L 1134.5,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 1134.5,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 1134.5,
+                  "y": 314
+                },
+                "label": {
+                  "x": 1134.5,
+                  "y": 266
+                },
+                "points": [
+                  {
+                    "x": 1134.5,
+                    "y": 218
+                  },
+                  {
+                    "x": 1134.5,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision:serveurSupervision": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 789,136 L 1309.5,136 Q 1317.5,136 1317.5,144 L 1317.5,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 1317.5,
+                  "y": 160
+                },
+                "label": {
+                  "x": 1317.5,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 1317.5,
+                    "y": 136
+                  },
+                  {
+                    "x": 1317.5,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision->sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision::uniteCommunicationSansFil:uniteCommunicationSansFil": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 1317.5,218 L 1317.5,314",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 1317.5,
+                  "y": 218
+                },
+                "targetPoint": {
+                  "x": 1317.5,
+                  "y": 314
+                },
+                "label": {
+                  "x": 1317.5,
+                  "y": 266
+                },
+                "points": [
+                  {
+                    "x": 1317.5,
+                    "y": 218
+                  },
+                  {
+                    "x": 1317.5,
+                    "y": 314
+                  }
+                ],
+                "corner": 8
+              },
+              "composition:sosyValetExigences::architecturePhysique::sosyValet->sosyValetExigences::architecturePhysique::sosyValet::uniteAlimentationElectrique:uniteAlimentationElectrique": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top",
+                "path": "M 781,58 L 781,128 Q 781,136 789,136 L 1499.5,136 Q 1507.5,136 1507.5,144 L 1507.5,160",
+                "lineStyle": "orthogonal",
+                "sourcePoint": {
+                  "x": 781,
+                  "y": 58
+                },
+                "targetPoint": {
+                  "x": 1507.5,
+                  "y": 160
+                },
+                "label": {
+                  "x": 1507.5,
+                  "y": 136
+                },
+                "points": [
+                  {
+                    "x": 781,
+                    "y": 58
+                  },
+                  {
+                    "x": 781,
+                    "y": 136
+                  },
+                  {
+                    "x": 1507.5,
+                    "y": 136
+                  },
+                  {
+                    "x": 1507.5,
+                    "y": 160
+                  }
+                ],
+                "corner": 8
+              }
+            },
+            "expandedElements": [
+              "sosyValetExigences::architecturePhysique::sosyValet",
+              "sosyValetExigences::architecturePhysique::sosyValet::boxDepose",
+              "sosyValetExigences::architecturePhysique::sosyValet::enginTransport",
+              "sosyValetExigences::architecturePhysique::sosyValet::borneRecharge",
+              "sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision"
+            ]
+          }
+        }
+      },
+      "iv": {
+        "hiddenInternals": {},
+        "layout": {
+          "sosyValetExigences::architecturePhysique::sosyValet": {
+            "x": 16,
+            "y": 16,
+            "parentKey": null,
+            "w": 881,
+            "h": 750
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::boxDepose": {
+            "x": 638,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "w": 221,
+            "h": 128
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::enginTransport": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "w": 567,
+            "h": 398
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::borneRecharge": {
+            "x": 22,
+            "y": 494,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "w": 330,
+            "h": 128
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision": {
+            "x": 406,
+            "y": 494,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "w": 364,
+            "h": 128
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::panneauEntree": {
+            "x": 637,
+            "y": 224,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "collapsedW": 218,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::boxDepose::capteurBox": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::boxDepose",
+            "collapsedW": 177,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::boxSortie": {
+            "x": 637,
+            "y": 314,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "collapsedW": 211,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::capteurPlace": {
+            "x": 374,
+            "y": 670,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "collapsedW": 252,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::capteurMasse": {
+            "x": 340,
+            "y": 318,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::enginTransport",
+            "collapsedW": 205,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::detecteurPersonnes": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::enginTransport",
+            "collapsedW": 320,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::capteurOrientation": {
+            "x": 22,
+            "y": 318,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::enginTransport",
+            "collapsedW": 286,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::moduleAutodiagnostic": {
+            "x": 22,
+            "y": 228,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::enginTransport",
+            "collapsedW": 314,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::enginTransport::uniteCommunicationSansFil": {
+            "x": 22,
+            "y": 138,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::enginTransport",
+            "collapsedW": 320,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::borneRecharge::connecteurRecharge": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::borneRecharge",
+            "collapsedW": 286,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision::uniteCommunicationSansFil": {
+            "x": 22,
+            "y": 48,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet::serveurSupervision",
+            "collapsedW": 320,
+            "collapsedH": 58
+          },
+          "sosyValetExigences::architecturePhysique::sosyValet::uniteAlimentationElectrique": {
+            "x": 22,
+            "y": 670,
+            "parentKey": "sosyValetExigences::architecturePhysique::sosyValet",
+            "collapsedW": 320,
+            "collapsedH": 58
+          }
+        },
+        "ports": {},
+        "edgeRoutes": {},
+        "edgeAnchors": {},
+        "edgeGeometry": {},
+        "lineStyle": "orthogonal"
+      }
+    }
+  }
+}

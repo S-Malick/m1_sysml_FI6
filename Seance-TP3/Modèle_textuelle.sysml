@@ -393,6 +393,16 @@ package sosyValetExigences {
             part suiviRecharges : SuiviRecharges;
             part journalEvenements : JournalEvenements[0..*];
         }
+
+        /* ===== Allocations : partie logique -> partie physique ===== */
+        /* instances ajout√©es pour r√©aliser les allocations */
+        part smartphone : SmartPhone;
+        part posteExploitant : PosteExploitant;
+
+        allocate applicationConducteur to smartphone;
+        allocate logicielSupervision to sosyValet.serveurSupervision;
+        allocate tableauBordExploitant to posteExploitant;
+
     }
 }
 
