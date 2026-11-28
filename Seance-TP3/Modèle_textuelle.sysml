@@ -394,8 +394,6 @@ package sosyValetExigences {
             part journalEvenements : JournalEvenements[0..*];
         }
 
-        /* ===== Allocations : partie logique -> partie physique ===== */
-        /* instances ajout√©es pour r√©aliser les allocations */
         part smartphone : SmartPhone;
         part posteExploitant : PosteExploitant;
 
